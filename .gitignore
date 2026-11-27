@@ -1,0 +1,35 @@
+# Dependencies and build output
+node_modules/
+dist/
+.test-build/
+coverage/
+*.tsbuildinfo
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private source resources and review artifacts
+/resources/
+/tmp/
+/CV_*.pdf
+/WhatsApp Image *.jpeg
+/WhatsApp Image *.jpg
+/certificados/
+/certificates/
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*

@@ -1,0 +1,7 @@
+dist
+.test-build
+node_modules
+tmp
+pnpm-lock.yaml
+CV_*.pdf
+WhatsApp Image *.jpeg
